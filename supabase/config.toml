@@ -51,3 +51,8 @@ verify_jwt = false
 # empresa (x-api-key). Quem chama e outro sistema: verify_jwt = false.
 [functions.oem-provisionar]
 verify_jwt = false
+
+# Dispara e acompanha a carga a partir do DoctorSaaS (DEM-0665). Mesma
+# autenticacao por x-api-key das irmas; o motor continua sendo o oem-sync-passo.
+[functions.oem-carga]
+verify_jwt = false
