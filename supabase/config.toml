@@ -52,6 +52,11 @@ verify_jwt = false
 [functions.oem-provisionar]
 verify_jwt = false
 
+# O inverso: o DoctorSaaS solta uma unidade (revoga a chave, apaga o de-para e
+# desativa a empresa que ficar sem uso). Só pelo segredo de plataforma.
+[functions.oem-desprovisionar]
+verify_jwt = false
+
 # Dispara e acompanha a carga a partir do DoctorSaaS (DEM-0665). Mesma
 # autenticacao por x-api-key das irmas; o motor continua sendo o oem-sync-passo.
 [functions.oem-carga]
